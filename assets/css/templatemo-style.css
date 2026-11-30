@@ -466,6 +466,14 @@ button:hover {
     background-image: url(../images/fourth-main-icon.png);
 }
 
+/* Connected TV (About Me) */
+
+.left-image-post.ctv-post {
+    margin-top: 60px;
+    padding-top: 60px;
+    border-top: 2px solid rgba(250, 250, 250, 0.1);
+}
+
 
 /* My Work */
 
@@ -634,6 +642,33 @@ figure.snip1321.hover:after {
 
 section.contact-me {
     border-bottom: none;
+}
+
+.contact-email {
+    text-align: center;
+}
+
+.contact-email a {
+    display: inline-block;
+    padding: 16px 28px;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+    color: #fff;
+    background-color: rgba(250, 250, 250, 0.15);
+    border: 1px solid rgba(250, 250, 250, 0.35);
+    border-radius: 5px;
+    transition: all 0.5s;
+}
+
+.contact-email a i {
+    margin-right: 10px;
+    color: #a43f49;
+    transition: all 0.5s;
+}
+
+.contact-email a:hover {
+    color: #a43f49;
+    background-color: rgba(250, 250, 250, 1);
 }
 
 #contact input {
