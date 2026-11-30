@@ -466,6 +466,26 @@ button:hover {
     background-image: url(../images/fourth-main-icon.png);
 }
 
+/* Connected TV */
+
+.ctv .ctv-header-icon {
+    display: block;
+    width: 120px;
+    height: 100px;
+    margin: 0 auto 25px;
+}
+
+.service-item .ctv-service-icon {
+    width: 84px;
+    background-size: contain;
+    background-position: center;
+    background-image: url(../images/ctv-white-icon.svg);
+}
+
+.service-item:hover .ctv-service-icon {
+    background-image: url(../images/ctv-main-icon.svg);
+}
+
 
 /* My Work */
 
